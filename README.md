@@ -2,6 +2,7 @@
 
 **作者:** JK Team  
 **版本:** 1.0.0
+Sorry, my debug mode is not turned off.
 
 ## 功能特点
 
